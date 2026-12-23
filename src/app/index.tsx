@@ -90,7 +90,7 @@ export default function HomeScreen() {
 
           <Pressable
             disabled
-            className="flex-row items-center rounded-2xl bg-white p-4 border border-[#d6a85c] opacity-60"
+            className="flex-row items-center rounded-2xl bg-white p-4 border border-[#d6a85c] opacity-80"
           >
             <View className="h-14 w-14 items-center justify-center rounded-full bg-[#0b6b5a]">
               <MaterialCommunityIcons
@@ -119,7 +119,7 @@ export default function HomeScreen() {
 
           <Pressable
             disabled
-            className="flex-row items-center rounded-2xl bg-white p-4 border border-[#d6a85c] opacity-60"
+            className="flex-row items-center rounded-2xl bg-white p-4 border border-[#d6a85c] opacity-80"
           >
             <View className="h-14 w-14 items-center justify-center rounded-full bg-[#0b6b5a]">
               <MaterialCommunityIcons
